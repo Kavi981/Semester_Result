@@ -1,0 +1,5 @@
+{
+  "name": "Smart Semester Result & CGPA Tracker",
+  "description": "An application for students to view semester-wise results, track arrears, and see real-time SGPA & CGPA updates. Includes features for recalculating grades when arrears are cleared.",
+  "requestFramePermissions": []
+}
